@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 0;
+    background: #f7f7f7;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section {
+    margin-bottom: 50px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    background: white;
+}
+
+.box {
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    background: #87CEFA;
+    border: 2px solid #333;
+    text-align: center;
+    line-height: 50px;
+}
+
+.static {
+    position: static;
+}
+
+.relative {
+    position: relative;
+    top: 10px;
+    left: 20px;
+    background: #FFD700;
+}
+
+.absolute {
+    position: absolute;
+    top: 200px;
+    left: 300px;
+    background: #FF6347;
+}
+
+.fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: #32CD32;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    background: #FF69B4;
+}
+
+.display-block {
+    display: block;
+    background: #B0E0E6;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.display-inline {
+    display: inline;
+    background: #F08080;
+    padding: 5px;
+}
+
+.display-inline-block {
+    display: inline-block;
+    background: #90EE90;
+    padding: 10px;
+    margin: 5px;
+    width: 120px;
+}
+
+.display-flex {
+    display: flex;
+    gap: 10px;
+    background: #FFA07A;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.display-flex div {
+    background: white;
+    padding: 10px;
+    border: 1px solid #000;
+}
+
+.display-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background: #DDA0DD;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.display-grid div {
+    background: white;
+    border: 1px solid #000;
+    padding: 10px;
+    text-align: center;
+}
+
+.display-none {
+    display: none; 
+}
